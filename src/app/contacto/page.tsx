@@ -25,38 +25,20 @@ export default function LandingPage() {
       <NavbarStyleCentered
       navItems={[
         {
-          name: "Inicio",
-          id: "/",
-        },
+          name: "Inicio",          id: "/"},
         {
-          name: "Capilaridad",
-          id: "/servicios/humedad-capilaridad-bilbao",
-        },
+          name: "Capilaridad",          id: "/servicios/humedad-capilaridad-bilbao"},
         {
-          name: "Condensación",
-          id: "/servicios/condensacion-viviendas-vizcaya",
-        },
+          name: "Condensación",          id: "/servicios/condensacion-viviendas-vizcaya"},
         {
-          name: "Filtraciones",
-          id: "/servicios/filtraciones-sotanos-barakaldo",
-        },
+          name: "Filtraciones",          id: "/servicios/filtraciones-sotanos-barakaldo"},
         {
-          name: "Blog",
-          id: "/blog",
-        },
+          name: "Blog",          id: "/blog"},
         {
-          name: "Contacto",
-          id: "/contacto",
-        },
+          name: "Contacto",          id: "/contacto"},
       ]}
       button={{
-        text: "Diagnóstico Gratuito",
-        href: "/contacto",
-      }}
-      topBarButton={{
-        text: "WhatsApp: 944 078 417",
-        href: "https://wa.me/34944078417",
-      }}
+        text: "Hacer diagnóstico gratuito",        href: "tel:+34944078417"}}
       logoSrc="http://img.b2bpic.net/free-vector/creative-thanks-giving-25-flat-icon-pack-such-as-sms-you-wind-thank-fall_1142-26675.jpg"
       logoAlt="Logo EuskalSec"
       brandName="EuskalSec"
@@ -67,8 +49,7 @@ export default function LandingPage() {
       <ContactSplit
       useInvertedBackground={false}
       background={{
-        variant: "plain",
-      }}
+        variant: "plain"}}
       tag="Contacto"
       title="Ponte en contacto con EuskalSec"
       description="Envíanos tu consulta, solicita un diagnóstico gratuito o un presupuesto sin compromiso. Estamos en C/ 22 de enero nº6 bajo, Barakaldo. Teléfono: 944 078 417."
@@ -87,99 +68,55 @@ export default function LandingPage() {
       <FooterBase
       columns={[
         {
-          title: "Servicios",
-          items: [
+          title: "Servicios",          items: [
             {
-              label: "Humedad por Capilaridad",
-              href: "/servicios/humedad-capilaridad-bilbao",
-            },
+              label: "Humedad por Capilaridad",              href: "/servicios/humedad-capilaridad-bilbao"},
             {
-              label: "Humedad por Condensación",
-              href: "/servicios/condensacion-viviendas-vizcaya",
-            },
+              label: "Humedad por Condensación",              href: "/servicios/condensacion-viviendas-vizcaya"},
             {
-              label: "Filtraciones Laterales",
-              href: "/servicios/filtraciones-sotanos-barakaldo",
-            },
+              label: "Filtraciones Laterales",              href: "/servicios/filtraciones-sotanos-barakaldo"},
             {
-              label: "Diagnóstico Gratuito",
-              href: "/contacto",
-            },
+              label: "Diagnóstico Gratuito",              href: "/contacto"},
           ],
         },
         {
-          title: "Empresa",
-          items: [
+          title: "Empresa",          items: [
             {
-              label: "¿Por qué EuskalSec?",
-              href: "#why-euskalsec",
-            },
+              label: "¿Por qué EuskalSec?",              href: "#why-euskalsec"},
             {
-              label: "Galería de Trabajos",
-              href: "#gallery",
-            },
+              label: "Galería de Trabajos",              href: "#gallery"},
             {
-              label: "Testimonios",
-              href: "#testimonials",
-            },
+              label: "Testimonios",              href: "#testimonials"},
             {
-              label: "Blog",
-              href: "/blog",
-            },
+              label: "Blog",              href: "/blog"},
           ],
         },
         {
-          title: "Contacto",
-          items: [
+          title: "Contacto",          items: [
             {
-              label: "C/ 22 de enero nº6 bajo, Barakaldo",
-              href: "https://maps.app.goo.gl/YourGoogleMapsLink",
-            },
+              label: "C/ 22 de enero nº6 bajo, Barakaldo",              href: "https://maps.app.goo.gl/YourGoogleMapsLink"},
             {
-              label: "Teléfono: 944 078 417",
-              href: "tel:+34944078417",
-            },
+              label: "Teléfono: 944 078 417",              href: "tel:+34944078417"},
             {
-              label: "WhatsApp: 944 078 417",
-              href: "https://wa.me/34944078417",
-            },
-            {
-              label: "info@euskalsec.com",
-              href: "mailto:info@euskalsec.com",
-            },
+              label: "info@euskalsec.com",              href: "mailto:info@euskalsec.com"},
           ],
         },
         {
-          title: "Zonas donde trabajamos",
-          items: [
+          title: "Zonas donde trabajamos",          items: [
             {
-              label: "Bilbao",
-              href: "/servicios/humedad-capilaridad-bilbao",
-            },
+              label: "Bilbao",              href: "/servicios/humedad-capilaridad-bilbao"},
             {
-              label: "Barakaldo",
-              href: "/servicios/filtraciones-sotanos-barakaldo",
-            },
+              label: "Barakaldo",              href: "/servicios/filtraciones-sotanos-barakaldo"},
             {
-              label: "Getxo",
-              href: "#",
-            },
+              label: "Getxo",              href: "#"},
             {
-              label: "Sestao",
-              href: "#",
-            },
+              label: "Sestao",              href: "#"},
             {
-              label: "Santurtzi",
-              href: "#",
-            },
+              label: "Santurtzi",              href: "#"},
             {
-              label: "Vitoria-Gasteiz",
-              href: "#",
-            },
+              label: "Vitoria-Gasteiz",              href: "#"},
             {
-              label: "San Sebastián",
-              href: "#",
-            },
+              label: "San Sebastián",              href: "#"},
           ],
         },
       ]}
